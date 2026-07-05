@@ -1,7 +1,7 @@
 services:
   scratch-map:
     container_name: scratch-map
-    image: ad3m3r5/scratch-map:latest
+    image: ghcr.io/lzpreslav/scratch-map:latest
     restart: unless-stopped
     ports:
       - "8080:8080"

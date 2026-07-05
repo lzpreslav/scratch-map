@@ -17,7 +17,7 @@ Be sure to pay attention to any `Breaking Changes` in [CHANGELOG](./CHANGELOG.md
 #### Docker Run
 
 ```
-docker pull ad3m3r5/scratch-map:latest
+docker pull ghcr.io/lzpreslav/scratch-map:latest
 
 docker stop scratch-map
 
