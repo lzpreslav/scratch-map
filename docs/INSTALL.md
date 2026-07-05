@@ -51,7 +51,7 @@ docker run -d --restart=always \
   --name scratch-map -p 8080:8080 \
   -e PORT=8080 -e DATA_DIR=/my-data-dir \
   -v /opt/containers/scratch-map/data:/my-data-dir \
-  ad3m3r5/scratch-map:latest
+  ghcr.io/lzpreslav/scratch-map:latest
 ```
 
 #### Docker Compose
@@ -59,7 +59,7 @@ docker run -d --restart=always \
 ```
 cd /opt/containers/scratch-map
 
-wget https://raw.githubusercontent.com/ad3m3r5/scratch-map/refs/heads/main/compose.yaml
+wget https://raw.githubusercontent.com/lzpreslav/scratch-map/refs/heads/main/compose.yaml
 
 docker compose up -d
 ```
