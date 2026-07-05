@@ -1,5 +1,7 @@
 # SCRATCH-MAP
 
+> This is a personal fork of [ad3m3r5/scratch-map](https://github.com/ad3m3r5/scratch-map) maintained for dependency and container image updates.
+
 ![logo](https://user-images.githubusercontent.com/11009228/201435148-647ed019-7cec-4e75-bce9-a4d1972fb4e9.jpg)
 
 <p style="text-align: center;">An open-source scratch-off style map to track your travels.</p>
