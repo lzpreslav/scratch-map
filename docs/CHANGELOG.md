@@ -6,6 +6,7 @@ This changelog will be based on the syntax provided by [keep a changelog](https:
   - [README](../README.md)
   - Changes
     - [Unreleased](#unreleased---tbd)
+    - [1.3.0](#130---2026-07-05)
     - [1.2.3](#123---2024-12-08)
     - [1.2.2](#122---2024-11-27)
     - [1.2.1](#121---2024-11-26)
@@ -21,6 +22,25 @@ This changelog will be based on the syntax provided by [keep a changelog](https:
 - Multi-Visit Support
 - "Home" country tagging
 - Full date-picker rather than just "Year"
+
+## [1.3.0] - 2026-07-05
+
+First release of this personal fork. Note the removal of 32-bit ARM (`linux/arm/v7`) images below.
+
+### Added
+- CI workflow that builds the Docker image on pull requests and pushes to `main`
+
+### Changed
+- Upgraded the base image from end-of-life Node 18 to Node 24 LTS Alpine
+- Updated all npm dependencies to their latest patched releases
+- Reduced image size with a multi-stage, production-only build
+- Container images are now published to GitHub Container Registry (ghcr.io) instead of Docker Hub
+
+### Removed
+- `linux/arm/v7` (32-bit ARM) image builds
+
+### Security
+- Cleared all HIGH/CRITICAL image CVEs by updating the base image and removing the unused npm/yarn/corepack tooling from the runtime
 
 ## [1.2.3] - 2024-12-08
 
