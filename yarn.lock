@@ -890,6 +890,16 @@ supports-preserve-symlinks-flag@^1.0.0:
   resolved "https://registry.yarnpkg.com/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz#6eda4bd344a3c94aea376d4cc31bc77311039e09"
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
+svg-pan-zoom-container@^0.6.1:
+  version "0.6.1"
+  resolved "https://registry.yarnpkg.com/svg-pan-zoom-container/-/svg-pan-zoom-container-0.6.1.tgz#c2f716eeac053406aa26930d97f445f0888cf789"
+  integrity sha512-bfGYODNz3C4WxkPTdvujBaiHlVpiR8HNPX6nADWlg0Oa1jirlpmpHfjFzljGXrmyZrFwqqhsahx2lng4usMD1g==
+
+sweetalert2@^11.26.28:
+  version "11.26.28"
+  resolved "https://registry.yarnpkg.com/sweetalert2/-/sweetalert2-11.26.28.tgz#92f1c970861850895f1c4a027be6e36e7cd9ee73"
+  integrity sha512-UCLlliU5dgAT9BKnCFYVd320uZukb219WyZQD+Tg441FSlR0YekSK25iPr0BaZqQ5Wjbj2ypku72dyEcPaK8lw==
+
 to-regex-range@^5.0.1:
   version "5.0.1"
   resolved "https://registry.yarnpkg.com/to-regex-range/-/to-regex-range-5.0.1.tgz#1648c44aae7c8d988a326018ed72f5b4dd0392e4"
