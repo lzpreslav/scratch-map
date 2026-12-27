@@ -18,6 +18,9 @@ app.set('view engine', 'pug');
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(express.static(path.join(global.__rootDir, 'public')));
+app.use('/js/sweetalert2.min.js', express.static(path.join(global.__rootDir, 'node_modules/sweetalert2/dist/sweetalert2.all.min.js')));
+app.use('/js/validator.min.js', express.static(path.join(global.__rootDir, 'node_modules/validator/validator.min.js')));
+app.use('/js/svg-pan-zoom-container.min.js', express.static(path.join(global.__rootDir, 'node_modules/svg-pan-zoom-container/iife/index.min.js')));
 
 // use express router
 app.use('/', indexRouter);
