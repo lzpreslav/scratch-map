@@ -25,4 +25,7 @@ WORKDIR $APP_DIR
 COPY --chown=node:node --from=deps /app/node_modules ./node_modules
 COPY --chown=node:node . .
 
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+  CMD wget -q --spider http://127.0.0.1:${PORT:-3000}/ || exit 1
+
 CMD [ "node", "server.js" ]

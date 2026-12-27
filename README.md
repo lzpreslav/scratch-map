@@ -4,7 +4,7 @@
 
 ![logo](https://user-images.githubusercontent.com/11009228/201435148-647ed019-7cec-4e75-bce9-a4d1972fb4e9.jpg)
 
-<p style="text-align: center;">An open-source scratch-off style map to track your travels.</p>
+<p align="center">An open-source scratch-off style map to track your travels.</p>
 
 [![GitHub Container Registry](https://img.shields.io/badge/ghcr.io-image-lightgrey?logo=github&style=plastic)](https://github.com/lzpreslav/scratch-map/pkgs/container/scratch-map)
 
@@ -15,7 +15,7 @@
   - [INSTALL](docs/INSTALL.md)
   - [CHANGELOG](docs/CHANGELOG.md)
   - [MAPS](docs/MAPS.md)
-  - [CONTRIBUTING](CONTRIBUTING.md)
+  - [CONTRIBUTING](docs/CONTRIBUTING.md)
   - [Tech Stack](#tech-stack)
   - [Screenshots](#screenshots)
   - [Credits](#credits)
@@ -37,6 +37,7 @@
   - Brazilian Map
   - Chinese Map
   - Indian Map
+  - Italian Map
   - Date Traveled To Location
   - Link a Photo Album URL to a Scratch
 
