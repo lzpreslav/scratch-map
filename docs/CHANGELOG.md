@@ -6,6 +6,7 @@ This changelog will be based on the syntax provided by [keep a changelog](https:
   - [README](../README.md)
   - Changes
     - [Unreleased](#unreleased---tbd)
+    - [1.4.0](#140---2026-12-27)
     - [1.2.4](#124---2026-11-08)
     - [1.3.0](#130---2026-07-05)
     - [1.2.3](#123---2024-12-08)
@@ -23,6 +24,20 @@ This changelog will be based on the syntax provided by [keep a changelog](https:
 - Multi-Visit Support
 - "Home" country tagging
 - Full date-picker rather than just "Year"
+
+## [1.4.0] - 2026-12-27
+
+Includes the features and fixes of upstream [1.2.4](#124---2026-11-08).
+
+### Changed
+- Upgraded to Express 5 and dotenv 18, and updated all other npm dependencies except `lowdb`
+- Browser libraries (`sweetalert2`, `validator`, `svg-pan-zoom-container`) are installed from npm instead of being checked in
+- Updated the GitHub Actions used to build and publish images
+
+### Security
+- Cleared all known CVEs in the npm dependencies, including a critical one in `proxy-addr`
+- Updated the browser copy of `validator`, which had a URL validation bypass (CVE-2025-56200)
+- Updated `sweetalert2` to a version without the hidden behavior targeting Russian-language visitors
 
 ## [1.2.4] - 2026-11-08
 
