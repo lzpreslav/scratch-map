@@ -92,7 +92,7 @@ export const postScratch = (async (req, res, next) => {
     console.debug(req.body);
   }
 
-  if (Object.keys(req.body).length !== 5) {
+  if (Object.keys(req.body ?? {}).length !== 5) {
     // body attribute count
     return res.status(422).json({ status: 422, message: 'Invalid attir length' }).send();
   } else if (typeof req.body.type !== 'string' || typeof req.body.code !== 'string' || typeof req.body.scratch !== 'boolean' || typeof req.body.year !== 'string' || typeof req.body.url !== 'string') {
